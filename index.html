@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WebDev Pro - Empresa líder en desarrollo web, diseño UX/UI y soluciones digitales">
+    <meta name="keywords" content="desarrollo web, diseño web, JavaScript, HTML, CSS, programación">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>WebDev Pro - Desarrollo Web Profesional</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <!-- Barra de navegación fija -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">💻</div>
+                WebDev Pro
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="presupuesto.html">Presupuesto</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección Hero -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Desarrollo Web de Última Generación</h1>
+                <p>Creamos experiencias digitales únicas que impulsan tu negocio hacia el éxito</p>
+                <a href="presupuesto.html" class="btn">Solicitar Presupuesto</a>
+            </div>
+        </section>
+
+        <!-- Sección de Servicios -->
+        <section class="section" id="servicios">
+            <div class="container">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <p class="section-subtitle">Ofrecemos soluciones completas para todas tus necesidades digitales</p>
+                
+                <div class="services-grid">
+                    <div class="service-card fade-in">
+                        <div class="service-icon">🎨</div>
+                        <h3>Diseño Web</h3>
+                        <p>Creamos diseños modernos, atractivos y responsive que se adaptan a cualquier dispositivo y cautivan a tu audiencia.</p>
+                    </div>
+                    
+                    <div class="service-card fade-in">
+                        <div class="service-icon">⚙️</div>
+                        <h3>Desarrollo Frontend</h3>
+                        <p>Implementamos las últimas tecnologías en HTML5, CSS3 y JavaScript para crear interfaces interactivas y dinámicas.</p>
+                    </div>
+                    
+                    <div class="service-card fade-in">
+                        <div class="service-icon">🚀</div>
+                        <h3>Optimización SEO</h3>
+                        <p>Mejoramos tu posicionamiento en buscadores para que tu sitio web alcance las primeras posiciones de Google.</p>
+                    </div>
+                    
+                    <div class="service-card fade-in">
+                        <div class="service-icon">📱</div>
+                        <h3>Apps Responsivas</h3>
+                        <p>Desarrollamos aplicaciones web que funcionan perfectamente en móviles, tablets y ordenadores de escritorio.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Noticias (cargadas con Ajax) -->
+        <section class="section" id="noticias">
+            <div class="container">
+                <h2 class="section-title">Últimas Noticias</h2>
+                <p class="section-subtitle">Mantente al día con las últimas novedades y tendencias del desarrollo web</p>
+                
+                <div class="news-grid" id="newsContainer">
+                    <div class="news-loading">Cargando noticias...</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Sobre Nosotros -->
+        <section class="section" id="sobre-nosotros">
+            <div class="container">
+                <h2 class="section-title">Sobre Nosotros</h2>
+                <p class="section-subtitle">Un equipo apasionado por la tecnología y el diseño</p>
+                
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">👥</div>
+                        <h3>Equipo Experto</h3>
+                        <p>Contamos con profesionales altamente cualificados con más de 10 años de experiencia en desarrollo web y diseño digital.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">🏆</div>
+                        <h3>Proyectos Exitosos</h3>
+                        <p>Hemos completado más de 500 proyectos exitosos para clientes de todo el mundo, siempre superando sus expectativas.</p>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">💡</div>
+                        <h3>Innovación Constante</h3>
+                        <p>Nos mantenemos actualizados con las últimas tecnologías y tendencias para ofrecer soluciones innovadoras y efectivas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>WebDev Pro</h3>
+                <p>Somos una empresa líder en desarrollo web y soluciones digitales, comprometidos con la excelencia y la innovación.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter">🐦</a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>📍 Calle Gran Vía, 123<br>28013 Madrid, España</p>
+                <p>📞 +34 912 345 678</p>
+                <p>✉️ <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="95fcfbf3fad5e2f0f7f1f0e3e5e7fabbf6faf8">[email&#160;protected]</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <p><a href="index.html" style="color: white; text-decoration: none;">Inicio</a></p>
+                <p><a href="galeria.html" style="color: white; text-decoration: none;">Galería</a></p>
+                <p><a href="presupuesto.html" style="color: white; text-decoration: none;">Presupuesto</a></p>
+                <p><a href="contacto.html" style="color: white; text-decoration: none;">Contacto</a></p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 WebDev Pro. Todos los derechos reservados. | <a href="#aviso-legal">Aviso Legal</a> | <a href="#privacidad">Política de Privacidad</a></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="./js/script.js"></script>
+</body>
+
+</html>

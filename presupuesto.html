@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Solicita tu presupuesto personalizado - WebDev Pro">
+    <meta name="keywords" content="presupuesto web, cotización, desarrollo web">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Presupuesto - WebDev Pro</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <!-- Barra de navegación fija -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">💻</div>
+                WebDev Pro
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="presupuesto.html" class="active">Presupuesto</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Solicita tu Presupuesto</h2>
+                <p class="section-subtitle">Completa el formulario y te enviaremos una cotización personalizada</p>
+                
+                <div class="form-container">
+                    <form id="budgetForm" novalidate>
+                        <!-- PARTE 1: DATOS DE CONTACTO -->
+                        <div class="form-section">
+                            <h2>📋 Datos de Contacto</h2>
+                            
+                            <div class="form-group">
+                                <label for="nombre">Nombre *</label>
+                                <input 
+                                    type="text" 
+                                    id="nombre" 
+                                    name="nombre" 
+                                    placeholder="Ej: Juan"
+                                    maxlength="15"
+                                    required
+                                >
+                                <span class="error-message" id="errorNombre">El nombre solo puede contener letras (máximo 15 caracteres)</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="apellidos">Apellidos *</label>
+                                <input 
+                                    type="text" 
+                                    id="apellidos" 
+                                    name="apellidos" 
+                                    placeholder="Ej: García López"
+                                    maxlength="40"
+                                    required
+                                >
+                                <span class="error-message" id="errorApellidos">Los apellidos solo pueden contener letras (máximo 40 caracteres)</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="telefono">Teléfono de Contacto *</label>
+                                <input 
+                                    type="tel" 
+                                    id="telefono" 
+                                    name="telefono" 
+                                    placeholder="Ej: 612345678"
+                                    maxlength="9"
+                                    required
+                                >
+                                <span class="error-message" id="errorTelefono">El teléfono debe contener exactamente 9 dígitos</span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Correo Electrónico *</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    placeholder="Ej: usuario@ejemplo.com"
+                                    required
+                                >
+                                <span class="error-message" id="errorEmail">Por favor, introduce un correo electrónico válido</span>
+                            </div>
+                        </div>
+                        
+                        <!-- PARTE 2: PRESUPUESTO -->
+                        <div class="form-section">
+                            <h2>💰 Configuración del Presupuesto</h2>
+                            
+                            <!-- Producto -->
+                            <div class="form-group">
+                                <label for="producto">Selecciona un Producto *</label>
+                                <select id="producto" name="producto" required>
+                                    <option value="">-- Selecciona una opción --</option>
+                                    <option value="500">Página Web Básica - 500€</option>
+                                    <option value="1200">Sitio Web Corporativo - 1.200€</option>
+                                    <option value="2500">E-commerce Completo - 2.500€</option>
+                                    <option value="3500">Aplicación Web Personalizada - 3.500€</option>
+                                    <option value="5000">Plataforma Web Avanzada - 5.000€</option>
+                                </select>
+                            </div>
+                            
+                            <!-- Plazo -->
+                            <div class="form-group">
+                                <label for="plazo">Plazo de Entrega (meses) *</label>
+                                <input 
+                                    type="number" 
+                                    id="plazo" 
+                                    name="plazo" 
+                                    min="1" 
+                                    max="12" 
+                                    value="3"
+                                    required
+                                >
+                                <p style="font-size: 0.9rem; color: var(--text-color); margin-top: 0.5rem;">
+                                    💡 Descuentos: 1-2 meses (0%), 3-4 meses (5%), 5-6 meses (10%), 7+ meses (15%)
+                                </p>
+                            </div>
+                            
+                            <!-- Extras -->
+                            <div class="form-group">
+                                <label>Extras Adicionales</label>
+                                <div class="checkbox-group">
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="extra1" name="extras" value="200">
+                                        <label for="extra1">
+                                            Diseño Responsive Avanzado
+                                            <span class="price-tag">+200€</span>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="extra2" name="extras" value="300">
+                                        <label for="extra2">
+                                            Optimización SEO Completa
+                                            <span class="price-tag">+300€</span>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="extra3" name="extras" value="400">
+                                        <label for="extra3">
+                                            Panel de Administración
+                                            <span class="price-tag">+400€</span>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="extra4" name="extras" value="250">
+                                        <label for="extra4">
+                                            Integración con Redes Sociales
+                                            <span class="price-tag">+250€</span>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="extra5" name="extras" value="500">
+                                        <label for="extra5">
+                                            Sistema de Pagos Online
+                                            <span class="price-tag">+500€</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Presupuesto Total -->
+                            <div class="budget-display">
+                                <h3>Presupuesto Total</h3>
+                                <div class="budget-amount" id="budgetAmount">0,00 €</div>
+                                <div class="budget-details" id="budgetDetails">
+                                    Selecciona un producto para ver el presupuesto
+                                </div>
+                            </div>
+                            
+                            <!-- Condiciones -->
+                            <div class="form-group">
+                                <div class="checkbox-item">
+                                    <input type="checkbox" id="condiciones" name="condiciones" required>
+                                    <label for="condiciones">
+                                        Acepto las <a href="#" style="color: var(--primary-color);">condiciones de privacidad</a> y el <a href="#" style="color: var(--primary-color);">aviso legal</a> *
+                                    </label>
+                                </div>
+                                <span class="error-message" id="errorCondiciones">Debes aceptar las condiciones para continuar</span>
+                            </div>
+                            
+                            <!-- Botones -->
+                            <div class="form-actions">
+                                <button type="submit" class="btn-submit" id="submitBtn">
+                                    📤 Enviar Presupuesto
+                                </button>
+                                <button type="reset" class="btn-reset">
+                                    🔄 Resetear Formulario
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>WebDev Pro</h3>
+                <p>Somos una empresa líder en desarrollo web y soluciones digitales, comprometidos con la excelencia y la innovación.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter">🐦</a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>📍 Calle Gran Vía, 123<br>28013 Madrid, España</p>
+                <p>📞 +34 912 345 678</p>
+                <p>✉️ <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="375e595158774052555352414745581954585a">[email&#160;protected]</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <p><a href="index.html" style="color: white; text-decoration: none;">Inicio</a></p>
+                <p><a href="galeria.html" style="color: white; text-decoration: none;">Galería</a></p>
+                <p><a href="presupuesto.html" style="color: white; text-decoration: none;">Presupuesto</a></p>
+                <p><a href="contacto.html" style="color: white; text-decoration: none;">Contacto</a></p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 WebDev Pro. Todos los derechos reservados. | <a href="#aviso-legal">Aviso Legal</a> | <a href="#privacidad">Política de Privacidad</a></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="./js/script.js"></script>
+    <script src="./js/presupuesto.js"></script>
+</body>
+
+</html>

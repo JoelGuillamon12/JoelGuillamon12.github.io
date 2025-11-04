@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con WebDev Pro - Estamos aquí para ayudarte">
+    <meta name="keywords" content="contacto, ubicación, mapa, dirección">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Contacto - WebDev Pro</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Leaflet CSS para el mapa -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+</head>
+
+<body>
+    <!-- Barra de navegación fija -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">💻</div>
+                WebDev Pro
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="presupuesto.html">Presupuesto</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Contáctanos</h2>
+                <p class="section-subtitle">Estamos aquí para responder tus preguntas y ayudarte con tu proyecto</p>
+                
+                <div class="contact-container">
+                    <!-- Información de contacto -->
+                    <div class="contact-info">
+                        <h3>📍 Información de Contacto</h3>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">🏢</div>
+                            <div class="contact-details">
+                                <h4>Dirección</h4>
+                                <p>Calle Gran Vía, 123<br>28013 Madrid, España</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h4>Teléfono</h4>
+                                <p>+34 912 345 678<br>Lunes a Viernes: 9:00 - 18:00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-details">
+                                <h4>Correo Electrónico</h4>
+                                <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="f49d9a929bb483919690918284869bda979b99">[email&#160;protected]</a><br><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d7a4b8a7b8a5a3b297a0b2b5b3b2a1a7a5b8f9b4b8ba">[email&#160;protected]</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">🌐</div>
+                            <div class="contact-details">
+                                <h4>Redes Sociales</h4>
+                                <div class="social-links" style="margin-top: 0.5rem;">
+                                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
+                                    <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter">🐦</a>
+                                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+                                    <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">⏰</div>
+                            <div class="contact-details">
+                                <h4>Horario de Atención</h4>
+                                <p>Lunes a Viernes: 9:00 - 18:00<br>Sábados: 10:00 - 14:00<br>Domingos: Cerrado</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Mapa interactivo -->
+                    <div class="map-container">
+                        <div id="map"></div>
+                        <div class="route-form">
+                            <input 
+                                type="text" 
+                                id="userLocation" 
+                                placeholder="Introduce tu dirección para calcular la ruta"
+                            >
+                            <button id="calculateRoute">🗺️ Calcular Ruta</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>WebDev Pro</h3>
+                <p>Somos una empresa líder en desarrollo web y soluciones digitales, comprometidos con la excelencia y la innovación.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">📘</a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter">🐦</a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>📍 Calle Gran Vía, 123<br>28013 Madrid, España</p>
+                <p>📞 +34 912 345 678</p>
+                <p>✉️ <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="0b62656d644b7c6e696f6e7d7b796425686466">[email&#160;protected]</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Enlaces Rápidos</h3>
+                <p><a href="index.html" style="color: white; text-decoration: none;">Inicio</a></p>
+                <p><a href="galeria.html" style="color: white; text-decoration: none;">Galería</a></p>
+                <p><a href="presupuesto.html" style="color: white; text-decoration: none;">Presupuesto</a></p>
+                <p><a href="contacto.html" style="color: white; text-decoration: none;">Contacto</a></p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 WebDev Pro. Todos los derechos reservados. | <a href="#aviso-legal">Aviso Legal</a> | <a href="#privacidad">Política de Privacidad</a></p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="./js/script.js"></script>
+    <!-- Leaflet JS para el mapa -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="./js/contacto.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,32 @@
+{
+  "noticias": [
+    {
+      "id": 1,
+      "titulo": "Lanzamiento de Nueva Plataforma Web",
+      "fecha": "2025-10-15",
+      "descripcion": "Presentamos nuestra nueva plataforma de desarrollo web con tecnologías de última generación que revolucionará la forma en que creamos sitios web.",
+      "imagen": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop"
+    },
+    {
+      "id": 2,
+      "titulo": "Curso Gratuito de JavaScript Avanzado",
+      "fecha": "2025-10-20",
+      "descripcion": "Únete a nuestro curso gratuito donde aprenderás las técnicas más avanzadas de JavaScript, incluyendo ES6+, async/await y más.",
+      "imagen": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=400&h=250&fit=crop"
+    },
+    {
+      "id": 3,
+      "titulo": "Nuevo Servicio de Diseño UX/UI",
+      "fecha": "2025-10-25",
+      "descripcion": "Ampliamos nuestros servicios con un equipo especializado en diseño de experiencia de usuario y interfaces modernas y atractivas.",
+      "imagen": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=250&fit=crop"
+    },
+    {
+      "id": 4,
+      "titulo": "Optimización SEO para tu Negocio",
+      "fecha": "2025-10-28",
+      "descripcion": "Descubre cómo nuestras estrategias de SEO pueden llevar tu sitio web a las primeras posiciones de Google y aumentar tu visibilidad online.",
+      "imagen": "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=400&h=250&fit=crop"
+    }
+  ]
+}
